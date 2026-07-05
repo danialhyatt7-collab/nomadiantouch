@@ -469,14 +469,14 @@ export function createCosmos(canvas) {
     { p: 1.00, cam: [0.0, 0.80, 9.8], look: [0, 0.55, 0], orbP: [0.0, 3.00, -1.6], spread: 0.00, ring: 1.00, halo: 0.50, rx: -1.35, dim: 0.95 },
   ] : [
     // desktop: text column left, orb sweeps the right hemisphere
-    { p: 0.00, cam: [0.0, 0.30, 7.4], look: [0, 0.55, 0], orbP: [0.0, 0.85, 0.0], spread: 0.00, ring: 1.00, halo: 0.50, rx: -1.35, dim: 1.00 },
+    { p: 0.00, cam: [0.0, 0.30, 7.4], look: [0, 0.55, 0], orbP: [0.9, 0.85, -0.3], spread: 0.00, ring: 1.00, halo: 0.50, rx: -1.35, dim: 1.00 },
     { p: 0.15, cam: [-1.2, 0.55, 6.4], look: [0, 0.20, 0], orbP: [2.1, 0.40, -0.4], spread: 0.06, ring: 0.85, halo: 0.35, rx: -1.15, dim: 0.90 },
     { p: 0.32, cam: [-1.8, 1.10, 5.6], look: [0, 0.05, 0], orbP: [2.4, 0.15, -0.6], spread: 0.16, ring: 0.65, halo: 0.55, rx: -0.85, dim: 0.90 },
     { p: 0.50, cam: [-1.0, 1.90, 6.0], look: [0, -0.05, 0], orbP: [2.0, -0.10, -1.0], spread: 0.55, ring: 0.35, halo: 0.20, rx: -0.55, dim: 0.85 },
     { p: 0.66, cam: [0.8, 2.50, 7.8], look: [0, 0.00, 0], orbP: [0.9, -0.30, -1.6], spread: 0.92, ring: 0.15, halo: 0.06, rx: -0.40, dim: 0.85 },
     { p: 0.80, cam: [1.6, 1.10, 6.2], look: [0, 0.15, 0], orbP: [2.2, 0.15, -0.6], spread: 0.40, ring: 0.65, halo: 0.30, rx: -0.85, dim: 0.90 },
-    { p: 0.93, cam: [0.4, 0.45, 5.6], look: [0, 0.45, 0], orbP: [0.0, 1.15, 0.0], spread: 0.00, ring: 1.00, halo: 0.55, rx: -1.30, dim: 0.85 },
-    { p: 1.00, cam: [0.0, 0.80, 9.6], look: [0, 0.55, 0], orbP: [0.0, 0.90, 0.0], spread: 0.00, ring: 1.00, halo: 0.50, rx: -1.35, dim: 1.00 },
+    { p: 0.93, cam: [0.4, 0.45, 5.6], look: [0, 0.45, 0], orbP: [0.6, 1.15, -0.2], spread: 0.00, ring: 1.00, halo: 0.55, rx: -1.30, dim: 0.85 },
+    { p: 1.00, cam: [0.0, 0.80, 9.6], look: [0, 0.55, 0], orbP: [0.0, 1.10, 0.0], spread: 0.00, ring: 1.00, halo: 0.50, rx: -1.35, dim: 1.00 },
   ];
 
   function sampleKeys(p) {

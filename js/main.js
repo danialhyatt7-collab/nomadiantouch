@@ -110,11 +110,22 @@ const io = new IntersectionObserver((entries) => {
 }, { threshold: 0.12, rootMargin: '0px 0px -8% 0px' });
 document.querySelectorAll('.reveal').forEach((el) => io.observe(el));
 
-/* ══════════ SECTION LABEL (HUD) ══════════ */
+/* ══════════ SECTION LABEL (HUD) + PILL NAV ══════════ */
 const sectionLabel = document.getElementById('sectionLabel');
+const navLinks = [...document.querySelectorAll('.pn-link')];
+// scene index → nav anchor (scarcity rides with Stories)
+const NAV_MAP = { 0: '#top', 1: '#answer', 2: '#trust', 3: '#stories', 4: '#stories', 5: '#promise', 6: '#book' };
+
+function setActiveNav(scene) {
+  const href = NAV_MAP[scene];
+  if (!href) return;
+  navLinks.forEach((a) => a.classList.toggle('is-active', a.getAttribute('href') === href));
+}
+
 const sectionIO = new IntersectionObserver((entries) => {
   for (const en of entries) {
     if (!en.isIntersecting) continue;
+    setActiveNav(en.target.dataset.scene);
     const label = en.target.dataset.section;
     if (!label || sectionLabel.textContent === label) continue;
     sectionLabel.classList.add('is-swap');
