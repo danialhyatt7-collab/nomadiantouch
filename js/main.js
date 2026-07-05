@@ -10,7 +10,7 @@ import { createCosmos } from './scene.js';
    Set your WhatsApp number in international format, digits only
    e.g. '923001234567'. Leave empty to use WhatsApp's share
    picker (booking text is still pre-written). */
-const OWNER_WHATSAPP = '';
+const OWNER_WHATSAPP = '923374841818';
 
 const prefersReduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
@@ -247,16 +247,16 @@ function refreshSummary() {
   if (!booking.service || !booking.day || !booking.time) { summaryEl.hidden = true; return; }
   summaryEl.hidden = false;
   summaryEl.innerHTML =
-    `SESSION — ${booking.service.toUpperCase()} · ${booking.mins} MIN · RS ${booking.price.toLocaleString()}<br>` +
-    `WHEN — ${fmtDay(booking.day)} · ${booking.time} PKT<br>` +
-    `WHERE — ${areaEl.value ? areaEl.value.toUpperCase() : '—'}`;
+    `SESSION · ${booking.service.toUpperCase()} · ${booking.mins} MIN · RS ${booking.price.toLocaleString()}<br>` +
+    `WHEN · ${fmtDay(booking.day)} · ${booking.time} PKT<br>` +
+    `WHERE · ${areaEl.value ? areaEl.value.toUpperCase() : '·'}`;
 }
 
 confirmBtn.addEventListener('click', () => {
   const msg =
 `Assalam-o-Alaikum! I'd like to book a session with Nomadian Touch.
 
-• Session: ${booking.service} (${booking.mins} min — Rs ${booking.price.toLocaleString()})
+• Session: ${booking.service} (${booking.mins} min, Rs ${booking.price.toLocaleString()})
 • Day: ${fmtDay(booking.day)}
 • Time: ${booking.time} (PKT)
 • Name: ${nameEl.value.trim()}
